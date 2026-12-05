@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.dynamichorizon.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/horizon-dark.png" /><img src="./assets/cards/horizon-light.png" width="32.4%" alt="Horizon" /></picture></a>&nbsp;<a href="https://www.backspacemac.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/backspace-dark.png" /><img src="./assets/cards/backspace-light.png" width="32.4%" alt="Backspace" /></picture></a>&nbsp;<a href="https://auracostudio.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/auraco-dark.png" /><img src="./assets/cards/auraco-light.png" width="32.4%" alt="Aura Co." /></picture></a>
+  <a href="https://www.dynamichorizon.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/horizon-dark.png" /><img src="./assets/cards/horizon-light.png" width="32.4%" alt="Horizon" /></picture></a>&nbsp;<a href="https://auracostudio.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/auraco-dark.png" /><img src="./assets/cards/auraco-light.png" width="32.4%" alt="aura co." /></picture></a>&nbsp;<a href="https://www.backspacemac.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/backspace-dark.png" /><img src="./assets/cards/backspace-light.png" width="32.4%" alt="Backspace" /></picture></a>
 </p>
 
 <p align="center">
