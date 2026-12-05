@@ -1,137 +1,78 @@
 <div align="center">
 
-# Hi there, I'm Wesley Cassio 👋
-### Founder & Software Product Engineer @ [Aura Co.](https://dynamichorizon.app) · macOS & iOS Specialist · QA Automation Engineer
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+  <img src="assets/hero-light.svg" alt="Wesley Cassio — Founder at Aura Co." width="100%" />
+</picture>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+premium+native+utilities+for+macOS+%26+iOS;Founder+%40+Aura+Co.+(400%2B+active+users+globally);Passionate+about+Quality+Engineering+%26+Automation;Software+Engineering+Student+%40+UniCesumar)](https://git.io/typing-svg)
+<br /><br />
 
-<p align="center">
-  <a href="https://linkedin.com/in/wesley-cassio-a7815b253"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://dynamichorizon.app"><img src="https://img.shields.io/badge/Aura_Co.-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Aura Co" /></a>
-  <a href="mailto:wesleycassio.sp@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Casx1"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
----
+[![Aura Co.](https://img.shields.io/badge/Studio-auracostudio.com-4F46E5?style=for-the-badge&labelColor=4338CA&logo=apple&logoColor=white)](https://auracostudio.com)&nbsp; [![DynamicHorizon](https://img.shields.io/badge/Horizon-dynamichorizon.app-2563EB?style=for-the-badge&labelColor=1D4ED8&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTQuNSA0QTIuNSAyLjUgMCAwIDAgMiA2LjV2MTFBMi41IDIuNSAwIDAgMCA0LjUgMjBoMTVhMi41IDIuNSAwIDAgMCAyLjUtMi41di0xMUEyLjUgMi41IDAgMCAwIDE5LjUgNGgtMTV6TTcuNSA2LjJoOWMuNiAwIDEgLjQgMSAxdjEuMmMwIC42LS40IDEtMSAxaC05Yy0uNiAwLTEtLjQtMS0xVjcuMmMwLS42LjQtMSAxLTF6Ii8%2BPC9zdmc%2B)](https://www.dynamichorizon.app)&nbsp; [![Backspace](https://img.shields.io/badge/Backspace-backspacemac.app-0EA5E9?style=for-the-badge&labelColor=0284C7&logo=cloudflare&logoColor=white)](https://www.backspacemac.app)
+<br />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wesley_Cassio-0A66C2?style=for-the-badge&labelColor=004182&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTQuNSAzQTEuNSAxLjUgMCAwIDAgMyA0LjV2MTVBMS41IDEuNSAwIDAgMCA0LjUgMjFoMTVhMS41IDEuNSAwIDAgMCAxLjUtMS41di0xNUExLjUgMS41IDAgMCAwIDE5LjUgM2gtMTV6TTcuNiA4LjhhMS4zIDEuMyAwIDEgMSAwLTIuNiAxLjMgMS4zIDAgMCAxIDAgMi42em0tMS4xIDguNHYtN2gyLjJ2N0g2LjV6bTQuMSAwdi03aDIuMXYxYy41LS44IDEuMy0xLjIgMi40LTEuMiAxLjggMCAyLjkgMS4xIDIuOSAzLjN2My45aC0yLjJ2LTMuNWMwLTEtLjQtMS42LTEuMy0xLjYtLjggMC0xLjQuNi0xLjYgMS4zdjMuOGgtMi4zeiIvPjwvc3ZnPg%3D%3D)](https://linkedin.com/in/wesley-cassio-a7815b253)&nbsp; [![Email](https://img.shields.io/badge/Contact-wesleycassio.sp%40gmail.com-16A34A?style=for-the-badge&labelColor=15803D&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTMuOCA1LjJBMi4yIDIuMiAwIDAgMCAxLjYgNy40djkuMmEyLjIgMi4yIDAgMCAwIDIuMiAyLjJoMTYuNGEyLjIgMi4yIDAgMCAwIDIuMi0yLjJWNy40YTIuMiAyLjIgMCAwIDAtMi4yLTIuMkgzLjh6bS40IDIuMiA3LjggNS4yIDcuOC01LjJINC4yeiIvPjwvc3ZnPg%3D%3D)](mailto:wesleycassio.sp@gmail.com)
 
 </div>
 
-## 👨‍💻 About Me
+<br />
 
-I am a **Software Product Engineer** and **Founder at Aura Co.**, an independent software studio crafting high-performance, polished utilities for the Apple ecosystem (macOS & iOS). With a strong foundation in **Software Quality Engineering (QA)**, **Cloud Architecture**, and **Product Design**, I build resilient, user-centric software from concept to global distribution.
+<img src="assets/divider.svg" alt="" width="100%" />
 
-- 🚀 **Founder @ Aura Co.**: Scaled native Apple utilities to **400+ active users globally**, managing product lifecycle, Swift/SwiftUI engineering, UX design, and distribution (Paddle, Sparkle).
-- 🧪 **Quality & Automation Engineer**: Hands-on experience developing AI-driven automated testing suites with Robot Framework, Python, Postman, and CI/CD pipelines with GitHub Actions.
-- 🎓 **Education**: B.S. in Software Engineering at UniCesumar (Expected: 2027).
-- 📜 **Certifications**: AWS Certified Cloud Practitioner | DET English Proficiency (C1 Advanced).
-- 💬 **Languages**: Portuguese (Native), English (C1 Fluent), Spanish (Basic), Chinese (Basic).
+## About
 
----
+Software Product Engineer and Founder of **[Aura Co.](https://auracostudio.com)** in São Paulo, Brazil, building native macOS software, Cloudflare edge backends, and automated testing systems.
 
-## 🛠️ Featured Software & Engineering Projects
+- **Aura Co. (`400+` Global Users):** Built and shipped native macOS software with end-to-end UX design, Swift engineering, Paddle payments, Cloudflare APIs, and Sparkle auto-updates.
+- **QA & Automation:** Experience building test suites with Python, Robot Framework, Postman, and GitHub Actions CI pipelines.
+- **Education & Credentials:** B.S. in Software Engineering at **UniCesumar** *(Expected 2027)* · **AWS Certified Cloud Practitioner** · **DET English C1 Advanced**.
+- **Languages:** Portuguese *(Native)* · English *(C1 Fluent)* · Spanish *(Basic)* · Chinese *(Basic)*.
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## Selected Software
+
+<div align="center">
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">🍏 DynamicHorizon</h3>
-      <p align="center">
-        <em>Native macOS utility deeply integrated into system behaviors to elevate desktop experiences.</em>
-      </p>
-      <p align="center">
-        <a href="https://dynamichorizon.app"><b>Website</b></a> · 
-        <code>Swift</code> · <code>SwiftUI</code> · <code>macOS</code>
-      </p>
+    <td width="50%" align="center">
+      <a href="https://www.dynamichorizon.app">
+        <img src="assets/card-horizon.svg" alt="DynamicHorizon — Dynamic Island for macOS" width="100%" />
+      </a>
     </td>
-    <td width="50%">
-      <h3 align="center">⚡ Backspace</h3>
-      <p align="center">
-        <em>Mac-native utility for dynamic wallpapers, smooth animations, and workflow enhancements.</em>
-      </p>
-      <p align="center">
-        <a href="https://backspacemac.app"><b>Website</b></a> · 
-        <code>Swift</code> · <code>AppKit</code> · <code>macOS</code>
-      </p>
+    <td width="50%" align="center">
+      <a href="https://www.backspacemac.app">
+        <img src="assets/card-backspace.svg" alt="Backspace — Live Wallpaper Engine for macOS" width="100%" />
+      </a>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3 align="center">🗂️ Shelf / Docky</h3>
-      <p align="center">
-        <em>A modern, elegant Dock replacement for macOS with custom layouts, window switcher, and native feel.</em>
-      </p>
-      <p align="center">
-        <code>Swift</code> · <code>macOS 14+</code> · <code>Open Source</code>
-      </p>
+    <td width="50%" align="center">
+      <img src="assets/card-shelf.svg" alt="Shelf — Custom Dock Replacement for macOS" width="100%" />
     </td>
-    <td width="50%">
-      <h3 align="center">🎮 Game Launcher</h3>
-      <p align="center">
-        <em>Modern Mac-native game library and launcher with artwork customization, metadata, and trailers.</em>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Casx1/GameLauncher"><b>Repository</b></a> · 
-        <code>Swift</code> · <code>Apple Silicon</code> · <code>macOS 13+</code>
-      </p>
+    <td width="50%" align="center">
+      <img src="assets/card-gamelauncher.svg" alt="GameLauncher — macOS Game Launcher" width="100%" />
     </td>
   </tr>
 </table>
 
-> 💡 **Engineering Hub**: Architected a custom multi-submodule monorepo structure with automated GitHub Actions sync hooks (`engineering-hub.sh`), orchestrating 11+ repositories seamlessly.
-
----
-
-## 💻 Tech Stack & Skills
-
-<div align="center">
-
-### Languages & Frameworks
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-007ACC?style=flat-square&logo=swift&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-
-### Quality Assurance & Testing
-![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=flat-square&logo=robot-framework&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Page Object Model](https://img.shields.io/badge/Design_Pattern-POM-blue?style=flat-square)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![API Testing](https://img.shields.io/badge/API-REST%20%26%20Integration-green?style=flat-square)
-
-### Platforms, Cloud & DevOps
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### Design & Product
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![UI/UX](https://img.shields.io/badge/Design-UI%2FUX%20Architecture-purple?style=flat-square)
-![Paddle](https://img.shields.io/badge/Payments-Paddle-darkgreen?style=flat-square)
-![Sparkle](https://img.shields.io/badge/Distribution-Sparkle-orange?style=flat-square)
+<sub>Also building a browser-based **Job Search &amp; Application Platform** *(Next.js + TypeScript, working name `job-platform`)* alongside a multi-submodule `Engineering` monorepo orchestrating `12` synchronized repositories.</sub>
 
 </div>
 
----
+<br />
 
-## 📊 GitHub Analytics
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## Engineering Stack
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Casx1&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Casx1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="165" alt="Top Languages" />
+  <img src="assets/stack-grid.svg" alt="Apple Native, Web & Edge Cloud, QA & Automation, Product & Infra" width="100%" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Casx1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
+<br />
 
----
+<img src="assets/divider.svg" alt="" width="100%" />
 
 <div align="center">
-  <sub>Crafted with precision by <a href="https://github.com/Casx1">Wesley Cassio</a> · Founder @ Aura Co.</sub>
+<sub><strong>Wesley Cassio</strong> &nbsp;&middot;&nbsp; <a href="https://auracostudio.com">Aura Co.</a> &nbsp;&middot;&nbsp; São Paulo, Brazil</sub>
 </div>

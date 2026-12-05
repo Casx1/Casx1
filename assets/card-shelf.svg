@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 180" width="446" height="180" role="img" aria-label="Shelf">
+  <defs>
+    <linearGradient id="g_shelf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+    <radialGradient id="rg_shelf" cx="15%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .card { fill: #ffffff; stroke: #e2e8f0; }
+    .title { fill: #0f172a; font-family: -apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',sans-serif; font-size: 20px; font-weight: 700; }
+    .desc { fill: #475569; font-family: -apple-system,BlinkMacSystemFont,'SF Pro Text','Segoe UI',sans-serif; font-size: 13px; }
+    .badge-bg { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1; }
+    .badge-txt { fill: #7c3aed; font-family: -apple-system,sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.4px; }
+    .tag-bg { fill: #f8fafc; stroke: #e2e8f0; stroke-width: 1; }
+    .tag-txt { fill: #334155; font-family: ui-monospace,SFMono-Regular,Menlo,monospace; font-size: 11px; font-weight: 600; }
+    @media (prefers-color-scheme: dark) {
+      .card { fill: #0e1420; stroke: #1e293b; }
+      .title { fill: #f8fafc; }
+      .desc { fill: #94a3b8; }
+      .badge-bg { fill: #141e30; stroke: #273549; }
+      .badge-txt { fill: #a78bfa; }
+      .tag-bg { fill: #141b29; stroke: #232e42; }
+      .tag-txt { fill: #cbd5e1; }
+    }
+  </style>
+  <rect x="1" y="1" width="444" height="178" rx="16" class="card" stroke-width="1.5"/>
+  <rect x="1" y="1" width="444" height="178" rx="16" fill="url(#rg_shelf)"/>
+  <rect x="24" y="1" width="90" height="3" rx="1.5" fill="url(#g_shelf)"/>
+
+  <!-- Icon Squircle -->
+  <rect x="24" y="24" width="44" height="44" rx="11" fill="url(#g_shelf)"/>
+  <g transform="translate(34, 34)"><rect x="2" y="13" width="20" height="7" rx="2.5" fill="none" stroke="white" stroke-width="1.8"/><rect x="5" y="15" width="3.5" height="3" rx="0.8" fill="white"/><rect x="10.2" y="15" width="3.5" height="3" rx="0.8" fill="white"/><rect x="15.5" y="15" width="3.5" height="3" rx="0.8" fill="white"/></g>
+
+  <!-- Title + Pill -->
+  <text x="80" y="45" class="title">Shelf</text>
+  <rect x="80" y="53" width="169" height="20" rx="6" class="badge-bg"/>
+  <text x="164.5" y="66.5" text-anchor="middle" class="badge-txt">CUSTOM DOCK · GPL-3.0</text>
+
+  <!-- Description -->
+  <text x="24" y="100" class="desc">Custom Dock replacement for macOS with pinned strips,</text>
+  <text x="24" y="119" class="desc">Cmd-Tab live window previews, and menu automation.</text>
+
+  <!-- Tags -->
+  <rect x="24" y="136" width="57" height="24" rx="7" class="tag-bg" /><text x="52.5" y="152" text-anchor="middle" class="tag-txt">Swift</text><rect x="89" y="136" width="64" height="24" rx="7" class="tag-bg" /><text x="121.0" y="152" text-anchor="middle" class="tag-txt">AppKit</text><rect x="161" y="136" width="78" height="24" rx="7" class="tag-bg" /><text x="200.0" y="152" text-anchor="middle" class="tag-txt">SkyLight</text><rect x="247" y="136" width="85" height="24" rx="7" class="tag-bg" /><text x="289.5" y="152" text-anchor="middle" class="tag-txt">macOS 14+</text>
+</svg>
