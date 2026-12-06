@@ -6,10 +6,7 @@
 </p>
 
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stack-v2-dark.png" />
-    <img src="./assets/cards/stack-v2-light.png" width="100%" alt="Tech Stack: Swift, Xcode, Apple, TypeScript, JavaScript, React, Next.js, Node.js, Python, Cloudflare, Redis, Git" />
-  </picture>
+  <img src="./assets/tech/swift.png" width="6.81%" alt="Swift" title="Swift" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/xcode.png" width="6.81%" alt="Xcode" title="Xcode" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/apple.png" width="6.81%" alt="macOS / Apple Platforms" title="macOS / Apple Platforms" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/typescript.png" width="6.81%" alt="TypeScript" title="TypeScript" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/javascript.png" width="6.81%" alt="JavaScript" title="JavaScript" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/react.png" width="6.81%" alt="React" title="React" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/nextjs.png" width="6.81%" alt="Next.js" title="Next.js" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/nodejs.png" width="6.81%" alt="Node.js" title="Node.js" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/python.png" width="6.81%" alt="Python" title="Python" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/cloudflare.png" width="6.81%" alt="Cloudflare" title="Cloudflare" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/redis.png" width="6.81%" alt="Redis" title="Redis" /><img src="./assets/cards/spacer.png" width="1.66%" height="1" alt="" /><img src="./assets/tech/git.png" width="6.81%" alt="Git" title="Git" />
 </p>
 
 <p>
