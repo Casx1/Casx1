@@ -5,7 +5,7 @@
     </clipPath>
   </defs>
   <rect x="2" y="2" width="124" height="124" rx="28" fill="#18181B" stroke="#71717A" stroke-opacity="0.35" stroke-width="2.5"/>
-  <g transform="translate(16.12, 15.36) scale(0.76)" clip-path="url(#apple-rainbow-clip)">
+  <g transform="translate(22, 20) scale(0.66)" clip-path="url(#apple-rainbow-clip)">
     <rect x="0" y="0" width="130" height="48" fill="#61BB46"/>
     <rect x="0" y="48" width="130" height="15.6" fill="#FDB827"/>
     <rect x="0" y="63.6" width="130" height="15.6" fill="#F5821F"/>
