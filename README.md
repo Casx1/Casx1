@@ -7,8 +7,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stack-dark.png" />
-    <img src="./assets/cards/stack-light.png" width="100%" alt="Tech Stack: Swift, Xcode, Apple, TypeScript, JavaScript, React, Next.js, Node.js, Python, Cloudflare, Redis, Git" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/stack-v2-dark.png" />
+    <img src="./assets/cards/stack-v2-light.png" width="100%" alt="Tech Stack: Swift, Xcode, Apple, TypeScript, JavaScript, React, Next.js, Node.js, Python, Cloudflare, Redis, Git" />
   </picture>
 </p>
 
