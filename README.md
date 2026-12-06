@@ -1,10 +1,8 @@
 <p>
-  <a href="https://auracostudio.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/intro-dark.png" />
-      <img src="./assets/cards/intro-light.png" width="100%" alt="Wesley Cassio — Founder &amp; Software Product Engineer at Aura Co." />
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/intro-dark.png" />
+    <img src="./assets/cards/intro-light.png" width="100%" alt="Founder &amp; Software Product Engineer at aura co." />
+  </picture>
 </p>
 
 <p>
